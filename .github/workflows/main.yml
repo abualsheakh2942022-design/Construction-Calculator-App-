@@ -1,9 +1,10 @@
-cat << 'EOF' > .github/workflows/main.yml
 name: Build Android Debug APK
+
 on:
   push:
     branches: [ "main" ]
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,4 +24,4 @@ jobs:
         with:
           name: app-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-EOF
+          

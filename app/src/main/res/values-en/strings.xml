@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========================================================== -->
+    <!-- English (en) — Left-to-Right (LTR)                         -->
+    <!-- ========================================================== -->
+    <string name="app_name">Civil Quantities</string>
+    <string name="app_tagline">Built for BS 8110 &amp; Sudan Specifications</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="action_back">Back</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="page_previous">Previous page</string>
+    <string name="page_next">Next page</string>
+
+    <!-- Language & Direction Settings (RTL / LTR) -->
+    <string name="language_title">Language &amp; Layout Direction</string>
+    <string name="language_subtitle">Choose Arabic (Right-to-Left) or English (Left-to-Right)</string>
+    <string name="language_arabic">العربية (RTL)</string>
+    <string name="language_english">English (LTR)</string>
+    <string name="language_system">Device default</string>
+    <string name="language_switch_short">عربي</string>
+    <string name="language_changed_message">App language switched to English (Left-to-Right)</string>
+
+    <!-- Bottom Navigation & Screen Titles -->
+    <string name="nav_home">Home</string>
+    <string name="nav_blueprints">Blueprints</string>
+    <string name="nav_concrete">Concrete</string>
+    <string name="nav_steel">Steel</string>
+    <string name="nav_boq">BOQ</string>
+
+    <string name="screen_home">Home</string>
+    <string name="screen_concrete">Concrete Works</string>
+    <string name="screen_steel">Reinforcement Steel</string>
+    <string name="screen_masonry">Masonry &amp; Bricks</string>
+    <string name="screen_finishing">Finishing &amp; Plaster</string>
+    <string name="screen_blueprints">Blueprints &amp; CAD Files</string>
+    <string name="screen_specs">Specification Booklets</string>
+    <string name="screen_work_plan">Work Plan &amp; Timeline</string>
+    <string name="screen_community">Engineers Community</string>
+    <string name="screen_boq">BOQ &amp; Cost Estimate</string>
+    <string name="screen_standards">Codes &amp; Specifications</string>
+    <string name="screen_saved_projects">Saved Projects</string>
+    <string name="screen_about_privacy">About &amp; Privacy</string>
+
+    <!-- Home Screen -->
+    <string name="home_badge_codes">BS 8110 / BS 4449</string>
+    <string name="home_badge_sudan_units">Sudan Market Units</string>
+    <string name="home_active_summary_title">Active project summary — tap to jump</string>
+    <string name="home_pill_boq_title">BOQ Total</string>
+    <string name="home_pill_boq_value">%1$s SDG</string>
+    <string name="home_pill_boq_subtitle">%1$d priced items</string>
+    <string name="home_pill_concrete_title">Current Concrete</string>
+    <string name="home_pill_concrete_value">%1$s m³</string>
+    <string name="home_pill_steel_title">Rebar Steel</string>
+    <string name="home_pill_steel_value">%1$s t</string>
+    <string name="home_pill_steel_subtitle">Bar dia d = %1$d mm</string>
+    <string name="home_pill_plan_title">Work Plan</string>
+    <string name="home_pill_plan_value_phases">%1$d phases</string>
+    <string name="home_pill_plan_value_start">Start plan</string>
+
+    <string name="home_featured_blueprints_title">Quantities from Blueprints &amp; CAD</string>
+    <string name="home_featured_blueprints_subtitle">Import drawing images, PDF, AutoCAD (DXF), and ETABS/CSV schedules directly</string>
+    <string name="home_featured_specs_title">Quantities from Spec Booklets &amp; Docs</string>
+    <string name="home_featured_specs_subtitle">Analyze Word (.docx), Excel (.xlsx), PDF, or paste contract specification clauses</string>
+    <string name="home_featured_community_title">Engineers Community &amp; Solutions</string>
+    <string name="home_featured_community_subtitle">Share site photos, design ideas, and practical field solutions with fellow engineers</string>
+    <string name="home_featured_work_plan_title">Flexible Work Plan &amp; Timeline</string>
+    <string name="home_featured_work_plan_subtitle">Interactive Gantt chart for calculated, saved, or manually entered projects</string>
+
+    <string name="home_modules_section_title">Quantity Take-Off Modules</string>
+    <string name="home_module_concrete_title">Concrete &amp; Mixes</string>
+    <string name="home_module_concrete_subtitle">C15, C20, C25, C30 footings, columns &amp; slabs</string>
+    <string name="home_module_steel_title">Reinforcement Steel</string>
+    <string name="home_module_steel_subtitle">Bar diameters, weights, stirrups &amp; 12m bars</string>
+    <string name="home_module_masonry_title">Masonry Works</string>
+    <string name="home_module_masonry_subtitle">Red clay bricks (per 1000), cement blocks &amp; mortar</string>
+    <string name="home_module_finishing_title">Plaster &amp; Finishing</string>
+    <string name="home_module_finishing_subtitle">Plastering, ceramic tiles, paint &amp; putty</string>
+    <string name="home_module_boq_title">BOQ &amp; Pricing</string>
+    <string name="home_module_boq_subtitle">Complete Bill of Quantities in SDG</string>
+    <string name="home_module_standards_title">Codes &amp; Specs</string>
+    <string name="home_module_standards_subtitle">Concrete cover, formwork striking &amp; hot weather</string>
+
+    <string name="home_sudan_units_title">Sudan Market Supply Units</string>
+    <string name="home_sudan_units_body">• Cement: 1 tonne = 20 bags (50 kg)\n• Sand &amp; Gravel: Small tipper = 4 m³ | Tata lorry = 16 m³ | Six-wheel = 11 m³\n• Water: 1 drum = 200 L\n• Rebar: Standard bar = 12 m (weight = d² / 162 kg/m)</string>
+    <string name="home_saved_projects_title">Saved Projects &amp; BOQs</string>
+    <string name="home_saved_projects_subtitle">View and export locally stored estimates and calculations</string>
+    <string name="home_about_privacy_title">About, Privacy &amp; Disclaimer</string>
+    <string name="home_about_privacy_subtitle">Privacy policy, safety standards &amp; community account controls</string>
+
+    <!-- About & Privacy Screen -->
+    <string name="about_version_format">Version %1$s (Build %2$d)</string>
+    <string name="about_package_format">Package ID: %1$s</string>
+    <string name="about_app_description">Engineering app for quantity take-off, pricing, and scheduling built for British Standards (BS 8110 / BS 4449) and Sudan market units.</string>
+    <string name="about_action_codes_guide">Codes Guide</string>
+    <string name="about_action_community_account">Manage Community Account</string>
+
+    <!-- Print & Watermark -->
+    <string name="print_report">Print PDF</string>
+    <string name="print_unavailable">Printing is not available on this device.</string>
+    <string name="print_continued_label">Continued</string>
+    <string name="print_footer_stamp">%1$s — Official Printed Report</string>
+    <string name="print_page_number">Page %1$d</string>
+    <string name="print_page_of">Page %1$d of %2$d</string>
+
+    <!-- Add new English translations below (keep matching keys in values/ and values-ar/) -->
+</resources>

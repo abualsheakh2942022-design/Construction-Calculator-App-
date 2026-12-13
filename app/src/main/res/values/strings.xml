@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========================================================== -->
+    <!-- App Identity & Platform Metadata (keep synced w/ metadata) -->
+    <!-- ========================================================== -->
+    <string name="app_name">حاسب الكميات الإنشائية</string>
+    <string name="app_tagline">وفق الكود البريطاني والمواصفات السودانية</string>
+
+    <!-- ========================================================== -->
+    <!-- Common Actions & Accessibility                             -->
+    <!-- ========================================================== -->
+    <string name="action_back">رجوع</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_close">إغلاق</string>
+    <string name="page_previous">الصفحة السابقة</string>
+    <string name="page_next">الصفحة التالية</string>
+
+    <!-- ========================================================== -->
+    <!-- Language & Direction Settings (RTL / LTR)                  -->
+    <!-- ========================================================== -->
+    <string name="language_title">اللغة واتجاه العرض</string>
+    <string name="language_subtitle">اختر العربية (من اليمين لليسار) أو الإنجليزية (من اليسار لليمين)</string>
+    <string name="language_arabic">العربية (RTL)</string>
+    <string name="language_english">English (LTR)</string>
+    <string name="language_system">لغة الجهاز</string>
+    <string name="language_switch_short">EN</string>
+    <string name="language_changed_message">تم تغيير لغة التطبيق إلى العربية (من اليمين لليسار)</string>
+
+    <!-- ========================================================== -->
+    <!-- Bottom Navigation & Screen Titles                          -->
+    <!-- ========================================================== -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_blueprints">المخططات</string>
+    <string name="nav_concrete">خرسانة</string>
+    <string name="nav_steel">تسليح</string>
+    <string name="nav_boq">المقايسة</string>
+
+    <string name="screen_home">الرئيسية</string>
+    <string name="screen_concrete">الخرسانات</string>
+    <string name="screen_steel">حديد التسليح</string>
+    <string name="screen_masonry">المباني والطوب</string>
+    <string name="screen_finishing">التشطيبات والبياض</string>
+    <string name="screen_blueprints">المخططات والملفات الهندسية</string>
+    <string name="screen_specs">كراسات المواصفات والمستندات</string>
+    <string name="screen_work_plan">خطة العمل والجدول الزمني</string>
+    <string name="screen_community">مجتمع المهندسين</string>
+    <string name="screen_boq">جدول الكميات والتكلفة</string>
+    <string name="screen_standards">الكود والمواصفات</string>
+    <string name="screen_saved_projects">المشاريع المحفوظة</string>
+    <string name="screen_about_privacy">عن التطبيق والخصوصية</string>
+
+    <!-- ========================================================== -->
+    <!-- Home Screen                                                -->
+    <!-- ========================================================== -->
+    <string name="home_badge_codes">BS 8110 / BS 4449</string>
+    <string name="home_badge_sudan_units">وحدات السوق السوداني</string>
+    <string name="home_active_summary_title">ملخص مشروعك النشط — اضغط للانتقال السريع</string>
+    <string name="home_pill_boq_title">المقايسة BOQ</string>
+    <string name="home_pill_boq_value">%1$s ج.س</string>
+    <string name="home_pill_boq_subtitle">%1$d بند مسعّر</string>
+    <string name="home_pill_concrete_title">الخرسانة الحالية</string>
+    <string name="home_pill_concrete_value">%1$s م³</string>
+    <string name="home_pill_steel_title">حديد التسليح</string>
+    <string name="home_pill_steel_value">%1$s طن</string>
+    <string name="home_pill_steel_subtitle">قطر د = %1$d مم</string>
+    <string name="home_pill_plan_title">خطة العمل</string>
+    <string name="home_pill_plan_value_phases">%1$d مراحل</string>
+    <string name="home_pill_plan_value_start">ابدأ خطة</string>
+
+    <string name="home_featured_blueprints_title">حساب الكميات من المخططات والملفات</string>
+    <string name="home_featured_blueprints_subtitle">استيراد صور الخرط، PDF، ملفات أوتوكاد (DXF)، وجداول ETABS/CSV مباشرة</string>
+    <string name="home_featured_specs_title">حساب الكميات من كراسات المواصفات والمستندات</string>
+    <string name="home_featured_specs_subtitle">تحليل ملفات Word (.docx)، Excel (.xlsx)، PDF، أو لصق بنود العقود والمواصفات</string>
+    <string name="home_featured_community_title">مجتمع المهندسين وتداول الحلول</string>
+    <string name="home_featured_community_subtitle">شارك صور الموقع، الأفكار التصميمية، والحلول الميدانية مع مهندسين آخرين</string>
+    <string name="home_featured_work_plan_title">خطة العمل والخارطة الزمنية المرنة</string>
+    <string name="home_featured_work_plan_subtitle">مخطط جانت تفاعلي للمشاريع المحسوبة، المحفوظة، أو المدخلة يدوياً مع مرونة التعديل</string>
+
+    <string name="home_modules_section_title">أقسام حساب الكميات والمواد</string>
+    <string name="home_module_concrete_title">الخرسانات والخلطات</string>
+    <string name="home_module_concrete_subtitle">C15, C20, C25, C30 والقواعد والأعمدة والأسقف</string>
+    <string name="home_module_steel_title">حديد التسليح</string>
+    <string name="home_module_steel_subtitle">الأقطار بالملي، الأوزان، الكانات والأسياخ التجارية</string>
+    <string name="home_module_masonry_title">أعمال المباني</string>
+    <string name="home_module_masonry_subtitle">الطوب الأحمر البلدي (بالألف) والبلك الأسمنتي والمونة</string>
+    <string name="home_module_finishing_title">البياض والتشطيبات</string>
+    <string name="home_module_finishing_subtitle">المحارة، السيراميك، والدهانات والمعجون</string>
+    <string name="home_module_boq_title">جدول الكميات والتسعير</string>
+    <string name="home_module_boq_subtitle">مقايسة كاملة BOQ بالجنيه السوداني (SDG)</string>
+    <string name="home_module_standards_title">الكود والمواصفات</string>
+    <string name="home_module_standards_subtitle">الغطاء الخرساني، فك الشدات، والصب في الطقس الحار</string>
+
+    <string name="home_sudan_units_title">وحدات وتوريدات السوق في السودان</string>
+    <string name="home_sudan_units_body">• الأسمنت: 1 طن = 20 شوال (50 كجم)\n• الرمل والكنكري: قلاب صغير = 4م³ | لوري تاتة = 16م³ | سكسويل = 11م³\n• المياه: 1 برميل = 200 لتر\n• السيخ: طول السيخة 12 متر (الوزن = d² / 162 كجم/متر)</string>
+    <string name="home_saved_projects_title">المشاريع والمقايسات المحفوظة</string>
+    <string name="home_saved_projects_subtitle">عرض وتصدير المقايسات والحسابات المخزنة محلياً</string>
+    <string name="home_about_privacy_title">عن التطبيق والخصوصية وإخلاء المسؤولية</string>
+    <string name="home_about_privacy_subtitle">سياسة الخصوصية، معايير الأمان، وإدارة حساب المجتمع</string>
+
+    <!-- ========================================================== -->
+    <!-- About & Privacy Screen                                     -->
+    <!-- ========================================================== -->
+    <string name="about_version_format">الإصدار %1$s (رقم البناء %2$d)</string>
+    <string name="about_package_format">معرف الحزمة: %1$s</string>
+    <string name="about_app_description">تطبيق هندسي لحصر الكميات والتسعير وجدولة الأعمال وفق الكود البريطاني (BS 8110 / BS 4449) والمواصفات والوحدات المعتمدة في السودان.</string>
+    <string name="about_action_codes_guide">دليل الكود</string>
+    <string name="about_action_community_account">إدارة حساب المجتمع</string>
+
+    <!-- Print & Watermark -->
+    <string name="print_report">طباعة PDF</string>
+    <string name="print_unavailable">خدمة الطباعة غير متاحة على هذا الجهاز.</string>
+    <string name="print_continued_label">تابع</string>
+    <string name="print_footer_stamp">%1$s — وثيقة هندسية مطبوعة</string>
+    <string name="print_page_number">صفحة %1$d</string>
+    <string name="print_page_of">صفحة %1$d من %2$d</string>
+
+    <!-- Add new translatable keys below (keep matching keys in values-ar and values-en) -->
+    <!-- Concrete Module Strings: -->
+    <!-- Steel Module Strings: -->
+    <!-- Masonry Module Strings: -->
+    <!-- Finishing Module Strings: -->
+    <!-- BOQ Module Strings: -->
+    <!-- Work Plan Module Strings: -->
+    <!-- Spec Analyzer Module Strings: -->
+    <!-- Community Module Strings: -->
+</resources>
